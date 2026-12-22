@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try PolicyDesk with a fictional document library. Ask a policy question, inspect a citation, or switch demo accounts.">
+  <title>PolicyDesk · Live demo</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./demo.css">
+  <script type="module" src="./demo.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">P</span>PolicyDesk</a>
+      <a class="github" href="https://github.com/Smriti2303/PolicyDesk">View source on GitHub</a>
+    </div>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">INTERACTIVE DEMO</p>
+        <h1 id="page-title">Ask a policy question.</h1>
+        <p class="subtitle">Try the sample library, check a source, and see how the answer changes when you switch accounts.</p>
+      </div>
+      <div class="account">
+        <label for="account">Demo account</label>
+        <div class="account-select"><select id="account"></select></div>
+      </div>
+    </section>
+    <section class="workspace" aria-label="PolicyDesk workbench">
+      <section class="conversation card" aria-labelledby="chat-title">
+        <header class="section-head">
+          <span class="chat-icon" aria-hidden="true">P</span>
+          <div><h2 id="chat-title">Policy assistant</h2><p id="scope">Fictional document library</p></div>
+        </header>
+        <div id="messages" class="messages" aria-live="polite" aria-relevant="additions text">
+          <div id="welcome" class="welcome">
+            <h3>What would you like to know?</h3>
+            <p>Choose a question or type your own.</p>
+            <div class="suggestions" aria-label="Example questions">
+              <button type="button" data-question="How many days of annual leave are available?">How many annual leave days do I get?</button>
+              <button type="button" data-question="What is the learning allowance?">What is my learning allowance?</button>
+              <button type="button" data-question="What are the travel reimbursement limits?">Show me the travel reimbursement limits</button>
+            </div>
+          </div>
+        </div>
+        <form id="question-form" class="composer">
+          <label class="sr-only" for="question">Ask about a sample policy</label>
+          <div class="input-row">
+            <input id="question" name="question" placeholder="Ask about a sample policy…" maxlength="180" autocomplete="off" required>
+            <button class="primary" type="submit">Ask</button>
+          </div>
+          <p class="composer-note">Fictional data · Search runs in your browser</p>
+        </form>
+      </section>
+      <aside class="library card" aria-labelledby="library-title">
+        <header><h2 id="library-title">Document library</h2><p id="library-count"></p></header>
+        <div id="documents" class="document-list"></div>
+      </aside>
+    </section>
+  </main>
+  <footer>PolicyDesk · Built by <a href="https://github.com/Smriti2303">Smriti Mahajan</a></footer>
+  <dialog id="source-dialog" aria-labelledby="source-title">
+    <div class="dialog-head">
+      <div><p class="eyebrow">FICTIONAL SOURCE</p><h2 id="source-title"></h2></div>
+      <form method="dialog"><button class="close" aria-label="Close source">×</button></form>
+    </div>
+    <div id="source-content" class="source-content"></div>
+  </dialog>
+</body>
+</html>

@@ -6,7 +6,7 @@
 
 Python · FastAPI · SQLite · Browser UI · Page-level citations
 
-[Quick start](#quick-start) · [What it can do](#what-it-can-do) · [Architecture](docs/architecture.md)
+[Try the live demo](https://smriti2303.github.io/PolicyDesk/) · [Quick start](#quick-start) · [Architecture](docs/architecture.md)
 
 </div>
 
@@ -31,6 +31,8 @@ Python · FastAPI · SQLite · Browser UI · Page-level citations
 </table>
 
 All screenshots show the running local demo with fictional documents and accounts. See [a question answered from a table](docs/images/table-evidence.png) for a third example.
+
+The [live browser demo](https://smriti2303.github.io/PolicyDesk/) lets you ask questions, switch fictional accounts, and open cited source pages. The full Python app below adds local document uploads, indexing, and optional model and microphone support.
 
 ## Quick start
 
