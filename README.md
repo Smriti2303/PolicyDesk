@@ -34,6 +34,14 @@ All screenshots show the running local demo with fictional documents and account
 
 The [live browser demo](https://smriti2303.github.io/PolicyDesk/) lets you ask questions, switch fictional accounts, and open cited source pages. The full Python app below adds local document uploads, indexing, and optional model and microphone support.
 
+## Engineering review: grounded and access-scoped retrieval
+
+1. Ask a question in the public demo and expand the cited source. Check that the displayed passage supports the answer rather than judging response fluency alone.
+2. Switch between fictional accounts and repeat the question; compare which assigned sources are accessible.
+3. Use the local Python application for file ingestion and optional model generation. Review the [architecture and data boundaries](docs/architecture.md) and run `python -m pytest -q` to exercise citation, table retrieval and account-access examples.
+
+The design separates extraction and indexing, account-scoped ranking, and answer generation. The default offline mode does not require a hosted model; optional outbound generation is explicitly configured.
+
 ## Quick start
 
 Use Python 3.11 or 3.12 from the project folder. The default demo needs no API key or model download.
