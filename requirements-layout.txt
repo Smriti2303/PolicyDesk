@@ -1,0 +1,5 @@
+docling==2.156.0
+easyocr==1.7.2
+opencv-python-headless>=4.8,<6
+PyMuPDF>=1.24,<2
+tiktoken>=0.8,<1

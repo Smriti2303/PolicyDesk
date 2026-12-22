@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "PolicyDesk Local Launcher",
+  "description": "Open the PolicyDesk document assistant running on your own computer.",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "Open PolicyDesk"
+  },
+  "background": {
+    "service_worker": "launcher.js"
+  }
+}
